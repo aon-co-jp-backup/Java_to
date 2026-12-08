@@ -1,3 +1,3 @@
 source: aon-co-jp/Java_to
-commit: 1a5ad0170225666a8f579cfb1485ff45f3abcc3d
-updated: 2026-12-04T17:48:26Z
+commit: 08108ec4ca41e44c12ee926a0f8b074b88f28b1b
+updated: 2026-12-08T08:10:03Z
